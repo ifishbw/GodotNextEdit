@@ -207,7 +207,11 @@ godot --headless --path . -s res://tests/test_claude_client.gd -- /tmp/claude_re
 ```
 
 To build a release zip (only `addons/next_edit`, from the last commit):
-`powershell -File tools/make_release.ps1`. It writes `dist/next_edit-<version>.zip`.
+`powershell -File tools/make_release.ps1` on Windows, or `tools/make_release.sh` on Linux and
+macOS (it also checks the zip against the Asset Library/Store rules). Both write
+`dist/next_edit-<version>.zip`. Steps for a release: bump `version` in
+`addons/next_edit/plugin.cfg`, add a `CHANGELOG.md` section, commit, run the script, tag
+`v<version>`, then fill in the forms using `docs/listing.md`.
 
 Issues and pull requests are welcome.
 
