@@ -1,0 +1,14 @@
+# Godot
+.godot/
+export_presets.cfg
+*.translation
+
+# Release builds
+dist/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+__pycache__/

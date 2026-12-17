@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cgon5nwcy7slx"]
+
+[ext_resource type="Script" uid="uid://bbq316ntnisak" path="res://scripts/spike.gd" id="1_unyhv"]
+
+[node name="Spike" type="StaticBody2D" unique_id=730969626]
+script = ExtResource("1_unyhv")

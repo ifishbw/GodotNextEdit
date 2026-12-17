@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cavnti8du42ia"]
+
+[ext_resource type="Script" uid="uid://bu02rq8vokv5t" path="res://scripts/player.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://b71n7mkvlu5vq" path="res://scripts/health_component.tscn" id="2_fhbv5"]
+[ext_resource type="Texture2D" path="res://art/player.svg" id="3_fhbv5"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aviac"]
+radius = 17.0
+height = 90.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1947854861]
+script = ExtResource("1")
+
+[node name="HealthComponent" parent="." unique_id=1839132446 instance=ExtResource("2_fhbv5")]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=379531291]
+position = Vector2(1, -2)
+texture = ExtResource("3_fhbv5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1855594933]
+shape = SubResource("CapsuleShape2D_aviac")

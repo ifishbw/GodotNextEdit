@@ -1,2 +1,10 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Line endings: LF in the repo, as Godot writes them.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.zip binary
+
+# The Asset Library downloads GitHub's zip of a commit. Ship only the plugin.
+/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore

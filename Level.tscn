@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cdaj61fsqb86j"]
+
+[ext_resource type="PackedScene" uid="uid://cavnti8du42ia" path="res://scripts/player.tscn" id="1_t7iv1"]
+[ext_resource type="PackedScene" uid="uid://c1ddqspmtmux6" path="res://scripts/Enemy.tscn" id="2_2nifc"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_aviac"]
+
+[node name="Level" type="Node2D" unique_id=989359751]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=440731685]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1015352364]
+shape = SubResource("WorldBoundaryShape2D_aviac")
+
+[node name="Player" parent="." unique_id=1947854861 instance=ExtResource("1_t7iv1")]
+position = Vector2(-77, -59)
+
+[node name="Enemy" parent="." unique_id=940279914 instance=ExtResource("2_2nifc")]
+position = Vector2(159, -37)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=628358576]

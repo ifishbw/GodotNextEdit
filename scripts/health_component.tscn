@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b71n7mkvlu5vq"]
+
+[ext_resource type="Script" uid="uid://d4xfjfseggnc" path="res://scripts/health_component.gd" id="1_cxol7"]
+
+[node name="HealthComponent" type="Node" unique_id=1839132446]
+script = ExtResource("1_cxol7")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=560494781]
+offset_right = 4.0
+offset_bottom = 27.0

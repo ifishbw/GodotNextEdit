@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://c1ddqspmtmux6"]
+
+[ext_resource type="Script" uid="uid://cbt0u8e8osc0x" path="res://scripts/enemy.gd" id="1_nl8vy"]
+[ext_resource type="Texture2D" path="res://art/enemy.svg" id="2_kqkmk"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_aviac"]
+radius = 24.020824
+
+[node name="Enemy" type="CharacterBody2D" unique_id=940279914]
+script = ExtResource("1_nl8vy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1888712036]
+shape = SubResource("CircleShape2D_aviac")
+
+[node name="LungeTime" type="Timer" parent="." unique_id=2137767187]
+
+[node name="CPUParticles2D" type="CPUParticles2D" parent="LungeTime" unique_id=2098383234]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=646714928]
+position = Vector2(-0.99999905, -4.7683716e-07)
+texture = ExtResource("2_kqkmk")
+
+[connection signal="timeout" from="LungeTime" to="." method="_on_lunge_time_timeout"]
